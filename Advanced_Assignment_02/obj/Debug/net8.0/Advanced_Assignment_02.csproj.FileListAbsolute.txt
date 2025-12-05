@@ -1,0 +1,15 @@
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.AssemblyInfoInputs.cache
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.AssemblyInfo.cs
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.csproj.CoreCompileInputs.cache
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.sourcelink.json
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\bin\Debug\net8.0\Advanced_Assignment_02.exe
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\bin\Debug\net8.0\Advanced_Assignment_02.deps.json
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\bin\Debug\net8.0\Advanced_Assignment_02.runtimeconfig.json
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\bin\Debug\net8.0\Advanced_Assignment_02.dll
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\bin\Debug\net8.0\Advanced_Assignment_02.pdb
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.dll
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\refint\Advanced_Assignment_02.dll
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.pdb
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\Advanced_Assignment_02.genruntimeconfig.cache
+D:\.NET(Route)\2_C#\Solution\Advanced_Assignment_02\obj\Debug\net8.0\ref\Advanced_Assignment_02.dll
