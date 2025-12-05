@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "n1qE5+HHcNA=",
+  "success": false,
+  "projectFilePath": "D:\\.NET(Route)\\2_C#\\Solution\\MVC\\session9\\Demo.Pl\\Demo.Pl.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'AutoMapper' from remote source 'https://api.nuget.org/v3-flatcontainer/automapper/index.json'.\r\n  There is not enough space on the disk.",
+      "projectPath": "D:\\.NET(Route)\\2_C#\\Solution\\MVC\\session9\\Demo.Pl\\Demo.Pl.csproj",
+      "filePath": "D:\\.NET(Route)\\2_C#\\Solution\\MVC\\session9\\Demo.Pl\\Demo.Pl.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": []
+    }
+  ]
+}
