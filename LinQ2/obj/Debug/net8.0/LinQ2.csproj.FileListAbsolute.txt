@@ -1,0 +1,15 @@
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.AssemblyInfoInputs.cache
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.AssemblyInfo.cs
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.csproj.CoreCompileInputs.cache
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.sourcelink.json
+D:\.NET(Route)\2_C#\Solution\LinQ2\bin\Debug\net8.0\LinQ2.exe
+D:\.NET(Route)\2_C#\Solution\LinQ2\bin\Debug\net8.0\LinQ2.deps.json
+D:\.NET(Route)\2_C#\Solution\LinQ2\bin\Debug\net8.0\LinQ2.runtimeconfig.json
+D:\.NET(Route)\2_C#\Solution\LinQ2\bin\Debug\net8.0\LinQ2.dll
+D:\.NET(Route)\2_C#\Solution\LinQ2\bin\Debug\net8.0\LinQ2.pdb
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.dll
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\refint\LinQ2.dll
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.pdb
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\LinQ2.genruntimeconfig.cache
+D:\.NET(Route)\2_C#\Solution\LinQ2\obj\Debug\net8.0\ref\LinQ2.dll
